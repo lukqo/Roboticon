@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  app:
+    build: .
+    container_name: robocachipun_app
+    restart: unless-stopped
+    volumes:
+      - ./:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    tty: true
+    stdin_open: true
+    # The following options are Linux-specific. To use webcam/serial devices, run with
+    # `docker-compose up --build` on Linux and map devices (example below).
+    # devices:
+    #   - "/dev/video0:/dev/video0"
+    # network_mode: "host"
