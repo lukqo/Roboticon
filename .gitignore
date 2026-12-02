@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+venv/
+__pycache__/
+*.pyc
+
+ml/model/*.pkl
+
+.vscode/
